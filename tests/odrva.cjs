@@ -24,6 +24,8 @@ if(staple.some(i=>/^(zout|peper|olijfolie)$/.test(i[0])))throw Error('staple lea
 if(!staple.some(i=>i[0]==='chilipeper'))throw Error('chilipeper wrongly excluded as staple');
 if(!ingredientLabel(pasta,pasta.ingredients.find(i=>i[0]==='olijfolie')).includes('8 el'))throw Error('detail source amount');
 if(filtered('Snel').some(r=>r.time===null))throw Error('unknown times included as quick recipes');
+if(filtered('Traag').some(r=>!(r.time>25))||filtered('Snel').some(r=>r.time>25))throw Error('slow filter must only include recipes over 25 min');
+if(!filtered('Traag').length)throw Error('slow filter empty');
 openR(pasta.id,'week');
 if(!document.getElementById('detail').innerHTML.includes("show('week')"))throw Error('return to week');
 if(!document.getElementById('detail').innerHTML.includes(pasta.sourceUrl))throw Error('source missing');
