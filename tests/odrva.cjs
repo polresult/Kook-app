@@ -26,6 +26,10 @@ if(!ingredientLabel(pasta,pasta.ingredients.find(i=>i[0]==='olijfolie')).include
 if(filtered('Snel').some(r=>r.time===null))throw Error('unknown times included as quick recipes');
 if(filtered('Traag').some(r=>!(r.time>25))||filtered('Snel').some(r=>r.time>25))throw Error('slow filter must only include recipes over 25 min');
 if(!filtered('Traag').length)throw Error('slow filter empty');
+document.getElementById('search').value='deeg';
+if(!filtered().some(r=>r.basic==='Deeg & brood'))throw Error('searching deeg must also find basic dough recipes');
+document.getElementById('search').value='';
+if(filtered().some(r=>r.basic))throw Error('basics must stay hidden without a search');
 openR(pasta.id,'week');
 if(!document.getElementById('detail').innerHTML.includes("show('week')"))throw Error('return to week');
 if(!document.getElementById('detail').innerHTML.includes(pasta.sourceUrl))throw Error('source missing');
