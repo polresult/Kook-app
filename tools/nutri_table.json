@@ -20380,5 +20380,731 @@ null,
 0.7,
 15,
 null
+],
+"fijn zeezout": [
+0,
+0,
+null,
+18
+],
+"vlokkenzout": [
+0,
+0,
+null,
+18
+],
+"grof zeezout (vlokken)": [
+0,
+0,
+null,
+18
+],
+"zout (voor het kookwater)": [
+0,
+0,
+null,
+18
+],
+"zuurdesemstarter (100% hydratatie)": [
+180,
+5,
+null,
+15
+],
+"semolina (om te bestuiven)": [
+360,
+12,
+null,
+10
+],
+"durumtarwegriesmeel (semola)": [
+360,
+12,
+null,
+10
+],
+"durumtarwegriesmeel (om te bestuiven)": [
+360,
+12,
+null,
+10
+],
+"durumtarwemeel (fijn gemalen, semola rimacinata)": [
+360,
+12,
+null,
+10
+],
+"fijn durummeel": [
+360,
+12,
+null,
+10
+],
+"durummeel (fijngemalen)": [
+360,
+12,
+null,
+10
+],
+"zuurdesempizzadeeg (bijv. My Go-To Pizza, zie Basis)": [
+240,
+8,
+null,
+null
+],
+"zuurdesempizzadeeg, volledig gerezen (bijv. My Go-To Pizza, zie Basis)": [
+240,
+8,
+null,
+null
+],
+"zuurdesempizzadeeg, koud uit de koelkast (bijv. New York-Style Pizza, zie Basis)": [
+240,
+8,
+null,
+null
+],
+"focacciadeeg (zie A Simple Focaccia, zie Basis)": [
+240,
+8,
+null,
+null
+],
+"calzonedeeg (zie Calzone, zie Basis)": [
+240,
+8,
+null,
+null
+],
+"diastatisch moutpoeder": [
+350,
+10,
+null,
+8
+],
+"ongekookte tomatensaus (Uncooked Tomato Sauce, zie Basis)": [
+40,
+1.5,
+null,
+15
+],
+"tomatensaus (gekookt, zie Basis)": [
+50,
+1.5,
+null,
+15
+],
+"ongekookte tomatensaus (zie Basis)": [
+40,
+1.5,
+null,
+15
+],
+"tomatensaus (ongekookt, zie Basis)": [
+40,
+1.5,
+null,
+15
+],
+"tarwebloem (ca. 11,5% eiwit)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem (om te bestuiven)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem met hoog eiwitgehalte (ca. 13% eiwit)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem (hoog eiwit, 12,7–14%)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem (ca. 12,7 tot 14% eiwit)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem (12,7 tot 14% eiwit)": [
+360,
+11,
+null,
+10
+],
+"tarwebloem (hoog eiwit, 12,7 tot 14%)": [
+360,
+11,
+null,
+10
+],
+"bloem (om te bestuiven)": [
+360,
+11,
+null,
+10
+],
+"hoge-extractiemeel (type 85)": [
+360,
+11,
+null,
+10
+],
+"tarwemeel type 85 (hoge extractie)": [
+360,
+11,
+null,
+10
+],
+"volkoren speltmeel": [
+345,
+12,
+null,
+10
+],
+"volkorentarwemeel": [
+345,
+12,
+null,
+10
+],
+"volkoren tarwemeel": [
+345,
+12,
+null,
+10
+],
+"vers gemalen volkorentarwemeel": [
+345,
+12,
+null,
+10
+],
+"volkoren roggemeel": [
+345,
+12,
+null,
+10
+],
+"maïsmeel (om te bestuiven)": [
+360,
+7,
+null,
+10
+],
+"fijn maïsmeel (om te roosteren)": [
+360,
+7,
+null,
+10
+],
+"mozzarella, geraspt (low-moisture)": [
+300,
+22,
+null,
+8
+],
+"mozzarella (low-moisture), geraspt": [
+300,
+22,
+null,
+8
+],
+"mozzarella, geraspt (laag vochtgehalte)": [
+300,
+22,
+null,
+8
+],
+"geraspte mozzarella (low-moisture, volvet)": [
+300,
+22,
+null,
+8
+],
+"verse mozzarella, uitgelekt en in stukjes van 2,5 cm": [
+250,
+18,
+null,
+null
+],
+"verse mozzarella (uitgelekt, in stukjes)": [
+250,
+18,
+null,
+null
+],
+"verse mozzarella (uitgelekt, in stukken van 2,5 cm)": [
+250,
+18,
+null,
+null
+],
+"verse mozzarella, uitgelekt en in stukjes": [
+250,
+18,
+null,
+null
+],
+"verse mozzarella, uitgelekt en in stukjes van 2 cm": [
+250,
+18,
+null,
+null
+],
+"olijfolie (om te bestrijken)": [
+900,
+0,
+null,
+13
+],
+"extra vierge olijfolie (om de pan in te vetten)": [
+900,
+0,
+null,
+13
+],
+"olijfolie (om in te vetten)": [
+900,
+0,
+null,
+13
+],
+"olijfolie (om de pannen in te vetten)": [
+900,
+0,
+null,
+13
+],
+"olijfolie (om de pan in te vetten)": [
+900,
+0,
+null,
+13
+],
+"extra vierge olijfolie (om in te vetten)": [
+900,
+0,
+null,
+13
+],
+"extra vierge olijfolie (om te besprenkelen)": [
+900,
+0,
+null,
+13
+],
+"canola- of plantaardige olie (om de pan in te vetten)": [
+900,
+0,
+null,
+13
+],
+"neutrale olie (om in te vetten)": [
+900,
+0,
+null,
+13
+],
+"Parmigiano-Reggiano (vers geraspt)": [
+400,
+33,
+null,
+6
+],
+"Parmigiano-Reggiano, vers geraspt": [
+400,
+33,
+null,
+6
+],
+"pecorino romano (vers geraspt)": [
+400,
+33,
+null,
+6
+],
+"knoflook, in dunne plakjes": [
+130,
+6,
+null,
+null
+],
+"knoflookconfit (of rauwe knoflook), in dunne plakjes": [
+130,
+6,
+null,
+null
+],
+"witte sesamzaad": [
+580,
+20,
+null,
+9
+],
+"wit sesamzaad (optioneel)": [
+580,
+20,
+null,
+9
+],
+"witte sesamzaadjes": [
+580,
+20,
+null,
+9
+],
+"pepperoni (in plakjes)": [
+500,
+22,
+null,
+null
+],
+"pepperoni, in plakjes": [
+500,
+22,
+null,
+null
+],
+"gekookte venkelworst (Sunday Fennel Sausage, zie Basis)": [
+300,
+17,
+null,
+null
+],
+"gekookte venkelworst (zie Sunday Fennel Sausage)": [
+300,
+17,
+null,
+null
+],
+"erbette (groene kruidensaus, zie Basis)": [
+280,
+2,
+null,
+15
+],
+"cherrytomaatjes, gehalveerd": [
+18,
+0.9,
+15,
+null
+],
+"verse of gedroogde kruiden (rozemarijn, oregano of tijm), fijngehakt": [
+50,
+3,
+null,
+3
+],
+"gedroogde kruiden (rozemarijn, oregano of tijm)": [
+50,
+3,
+null,
+3
+],
+"verse rozemarijn, fijngehakt": [
+50,
+3,
+null,
+3
+],
+"zwarte peper (vers gemalen)": [
+250,
+10,
+null,
+6
+],
+"ei (voor het bestrijken)": [
+140,
+12,
+55,
+null
+],
+"volle melk (voor het bestrijken)": [
+60,
+3.3,
+null,
+15
+],
+"volle melkpoeder": [
+500,
+26,
+null,
+8
+],
+"boter (om de vorm in te vetten)": [
+740,
+0.3,
+null,
+14
+],
+"geklaarde boter": [
+740,
+0.3,
+null,
+14
+],
+"escarole of krulandijvie, grof gehakt": [
+17,
+1.3,
+null,
+null
+],
+"zwarte olijven zonder pit (bijv. Kalamata)": [
+115,
+0.8,
+4,
+null
+],
+"Kalamata-olijven zonder pit, heel of gehalveerd": [
+115,
+0.8,
+4,
+null
+],
+"zwarte of Kalamata-olijven, ontpit en gehalveerd": [
+115,
+0.8,
+4,
+null
+],
+"kappertjes, uitgelekt en gehakt": [
+23,
+2,
+null,
+10
+],
+"kappertjes, uitgelekt en grof gehakt": [
+23,
+2,
+null,
+10
+],
+"ansjovisfilets (optioneel)": [
+210,
+29,
+4,
+null
+],
+"ansjovisfilets op olie, uitgelekt": [
+210,
+29,
+4,
+null
+],
+"gekookte kipfilet, in stukjes van 1,5 cm": [
+165,
+31,
+null,
+null
+],
+"geroosterde groene chilipepers, in blokjes": [
+40,
+2,
+null,
+null
+],
+"groene chilipepers, geroosterd en in blokjes": [
+40,
+2,
+null,
+null
+],
+"ijsblokjes (voor stoom)": [
+0,
+0,
+null,
+null
+],
+"provolone (in plakjes of blokjes)": [
+350,
+25,
+null,
+null
+],
+"ingelegde jalapeñoschijfjes": [
+20,
+1,
+null,
+null
+],
+"gepekelde jalapeñoschijfjes": [
+20,
+1,
+null,
+null
+],
+"verse basilicum (blaadjes)": [
+23,
+3,
+null,
+null
+],
+"verse basilicum (blaadjes, dun gesneden)": [
+23,
+3,
+null,
+null
+],
+"basilicumblaadjes": [
+23,
+3,
+null,
+null
+],
+"dikke plak bacon": [
+420,
+13,
+30,
+null
+],
+"dikgesneden ontbijtspek": [
+420,
+13,
+30,
+null
+],
+"ananas (vers of uit blik, uitgelekt, in kleine blokjes)": [
+50,
+0.5,
+null,
+null
+],
+"giardiniera (goed uitgelekt)": [
+20,
+1,
+null,
+null
+],
+"pancetta, in blokjes": [
+390,
+16,
+null,
+null
+],
+"verse peterselie, fijngescheurd": [
+36,
+3,
+null,
+null
+],
+"witte ui, in dunne ringen": [
+40,
+1.2,
+null,
+null
+],
+"rode ui, in zeer dunne plakjes": [
+40,
+1.2,
+null,
+null
+],
+"ingelegde rode ui, in plakken": [
+40,
+1.2,
+null,
+null
+],
+"ingelegde rode ui, in plakjes": [
+40,
+1.2,
+null,
+null
+],
+"groene paprika, grof gehakt": [
+20,
+0.9,
+150,
+null
+],
+"water of droge witte wijn": [
+40,
+0,
+null,
+15
+],
+"fontina, in blokjes": [
+390,
+26,
+null,
+null
+],
+"coppa of prosciutto": [
+250,
+26,
+null,
+null
+],
+"prosciutto, in dunne plakken": [
+250,
+26,
+null,
+null
+],
+"volle ricotta": [
+170,
+11,
+null,
+15
+],
+"geroosterde zuurdesembroodkruimels (Toasted Sourdough Bread Crumbs, zie Basis)": [
+390,
+12,
+null,
+null
+],
+"basilicumpesto (Basil Pesto, zie Basis)": [
+450,
+6,
+null,
+15
+],
+"oud zuurdesembrood (in plakken)": [
+250,
+8,
+null,
+null
+],
+"Calabrische chilipepers (in olie, uitgelekt)": [
+60,
+2,
+null,
+null
+],
+"bloemige aardappel (gebakken, gepeld en gepureerd)": [
+77,
+2,
+null,
+null
+],
+"aardappelen (vastkokend, bijv. Yukon Gold)": [
+77,
+2,
+null,
+null
+],
+"chocolade-hazelnootpasta (zoals Nutella)": [
+540,
+6,
+null,
+18
+],
+"olijfpekel": [
+10,
+0,
+null,
+15
 ]
 }
