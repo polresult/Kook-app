@@ -26,6 +26,15 @@ if(!ingredientLabel(pasta,pasta.ingredients.find(i=>i[0]==='olijfolie')).include
 if(filtered('Snel').some(r=>r.time===null))throw Error('unknown times included as quick recipes');
 if(filtered('Traag').some(r=>!(r.time>25))||filtered('Snel').some(r=>r.time>25))throw Error('slow filter must only include recipes over 25 min');
 if(!filtered('Traag').length)throw Error('slow filter empty');
+{const prevS=S.week.slice(),prevP=Object.assign({},S.plan);S.week=[];S.plan={};S.pantry={};S.gone={};
+const q=R.find(r=>r.id===126),o=R.find(r=>r.id===3017);
+planAll([q.id]);S.pantry['crème fraîche|g']=true;S.gone['feta|g']=true;
+let prev=shoppingTotals();S.week.push(o.id);S.plan[o.id]=2;refreshChecks(prev);
+if(S.pantry['crème fraîche|g'])throw Error('in-huis must reset when a new recipe needs more');
+if(S.gone['feta|g']!==true)throw Error('unchanged bought item should stay gone');
+renderShop();if(!document.getElementById('shopping').innerHTML.includes('restoreGone'))throw Error('restore button missing');
+restoreGone();if(Object.keys(S.gone).length)throw Error('restoreGone');
+S.week=prevS;S.plan=prevP;}
 document.getElementById('search').value='deeg';
 if(!filtered().some(r=>r.basic==='Deeg & brood'))throw Error('searching deeg must also find basic dough recipes');
 document.getElementById('search').value='';
