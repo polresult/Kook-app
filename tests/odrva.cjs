@@ -28,11 +28,11 @@ if(filtered('Traag').some(r=>!(r.time>25))||filtered('Snel').some(r=>r.time>25))
 if(!filtered('Traag').length)throw Error('slow filter empty');
 {const prevS=S.week.slice(),prevP=Object.assign({},S.plan);S.week=[];S.plan={};S.pantry={};S.gone={};
 const q=R.find(r=>r.id===126),o=R.find(r=>r.id===3017);
-planAll([q.id]);S.pantry['crème fraîche|g']=true;S.gone['feta|g']=true;
+planAll([q.id]);S.gone['feta|g']=true;
 let prev=shoppingTotals();S.week.push(o.id);S.plan[o.id]=2;refreshChecks(prev);
-if(S.pantry['crème fraîche|g'])throw Error('in-huis must reset when a new recipe needs more');
+
 if(S.gone['feta|g']!==true)throw Error('unchanged bought item should stay gone');
-renderShop();if(!document.getElementById('shopping').innerHTML.includes('restoreGone'))throw Error('restore button missing');
+renderShop();if(document.getElementById('shopping').innerHTML.includes('In huis'))throw Error('In huis button should be gone');if(!document.getElementById('shopping').innerHTML.includes('restoreGone'))throw Error('restore button missing');
 restoreGone();if(Object.keys(S.gone).length)throw Error('restoreGone');
 S.week=prevS;S.plan=prevP;}
 document.getElementById('search').value='deeg';
